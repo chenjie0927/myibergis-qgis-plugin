@@ -1,0 +1,35 @@
+# Don't copy packages folder into Docker - install via pip instead
+packages/
+
+# Don't copy Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Don't copy test artifacts
+.pytest_cache/
+htmlcov/
+.coverage
+*.cover
+
+# Don't copy git
+.git/
+.gitignore
+
+# Don't copy IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Don't copy OS files
+.DS_Store
+Thumbs.db
+
+# Don't copy documentation
+*.md
+docs/
+

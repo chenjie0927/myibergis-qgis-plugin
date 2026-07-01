@@ -1,0 +1,15 @@
+# Test dependencies
+pytest>=7.4.0
+pytest-cov>=4.1.0
+pytest-qt>=4.2.0
+pytest-timeout>=2.1.0
+# pytest-qgis>=2.1.0
+
+# Plugin dependencies (from main requirements.txt)
+swmm-api==0.4.60
+tqdm==4.66.4
+gmsh==4.11.1
+openpyxl==3.1.2
+pandamesh==0.1.6
+xlsxwriter==3.1.9
+geopandas==1.0.1

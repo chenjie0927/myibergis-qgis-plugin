@@ -1,0 +1,7 @@
+1.1.0
+*************
+- Parameterize tolerances into config_param_user
+- Remove unused field on inp_weir
+- Update checkproject messages
+- Fix landuse keyColumn on ground
+- Improve DWF and Inflow code managemnent
